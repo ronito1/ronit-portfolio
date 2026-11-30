@@ -31,8 +31,6 @@ Any static host works (Vercel, Netlify, GitHub Pages). For GitHub Pages: Setting
 
 - **Work, projects, skills:** edit the matching section in `index.html`.
 - **Résumé:** replace `assets/Ronit_Pathak_Resume.pdf`, keeping the file name.
-- **LinkedIn:** the button is commented out in the contact section of `index.html`. Add the profile URL and
-  uncomment it.
 
 ## Design
 
