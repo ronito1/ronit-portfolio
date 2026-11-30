@@ -177,6 +177,19 @@ a{color:inherit}
   border-bottom:1px solid var(--signal);transition:color .2s,text-shadow .2s}
 .repo:hover{color:var(--signal);text-shadow:var(--glow)}
 
+/* ---------- more projects (secondary row) ---------- */
+.more{margin-top:clamp(48px,7vw,80px)}
+.more-head{color:var(--dim);margin-bottom:16px}
+.minis{display:grid;gap:20px}
+@media (min-width:760px){.minis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:980px){.minis{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.mini{display:flex;flex-direction:column;gap:12px;padding:22px 0 0;border-top:1px dashed var(--rule-ink)}
+.mini .kind{font:500 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--dim)}
+.mini h4{font:600 19px/1.25 var(--sans);letter-spacing:-.005em}
+.mini p{color:#C9CCD3;font-size:15px}
+.mini .result{font:500 13px/1.5 var(--mono);color:var(--signal);letter-spacing:.02em}
+.mini .stack{margin-top:auto}
+
 /* ---------- skills spec sheet ---------- */
 .spec{width:100%;border-collapse:collapse}
 .spec th{text-align:left;font:500 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--graphite);

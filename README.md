@@ -56,6 +56,17 @@ the thousandth run as on the first.
   discrepancy detection, deployed on Render with Swagger docs and Postman test suites.
   *FastAPI, SQLAlchemy, Supabase.*
 
+### More projects
+
+- **[LILA BLACK Player Journeys](https://gaming-map-player-jr.vercel.app/)**: a browser tool that shows level
+  designers how players actually move, fight, loot and die across LILA BLACK's three maps, built from 5 days of
+  production telemetry (10–14 Feb 2026). *React, canvas, heatmaps.*
+- **[Velocity 3D Car](https://velocity-3dcar.vercel.app/)**: an interactive 3D car visualisation in HTML, CSS
+  and JavaScript using Google's 3D modelling tools. *3D web graphics, animation.*
+- **KrishiRaksha**: AI-powered crop disease and pest diagnosis with 95% accuracy and external API integration.
+  [Published in IJSREM](https://ijsrem.com/download/krishiraksha-a-disease-and-pest-control-app).
+  *AI/ML, computer vision.*
+
 ## Skills
 
 - **AI / LLM:** LLM systems, agentic workflows, RAG, context engineering, prompt engineering, structured
