@@ -1,0 +1,10 @@
+# macOS
+.DS_Store
+
+# Design review board, kept locally only
+mockup/
+
+# Editor / tooling
+.vscode/
+.idea/
+.vercel/
